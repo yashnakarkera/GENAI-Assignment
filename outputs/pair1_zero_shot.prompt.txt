@@ -1,0 +1,34 @@
+Two scientific papers address the same research question. Identify where they conflict.
+
+Allowed conflict types:
+- contradictory_results: the studies report opposing findings for the same question
+- methodological_disagreement: differences in methods, data, evaluation or experimental setup lead to different conclusions
+- replication_failure: a later study cannot reproduce a result reported by an earlier study
+- definition_scope_mismatch: the apparent conflict comes from different definitions, populations or conditions
+- effect_size_disagreement: same direction of effect, very different magnitudes
+- outdated_information: a claim from an earlier paper is challenged by more recent evidence
+
+=== PAPER A ===
+The most commonly used statistical models of civil war onset fail to correctly predict most occurrences of this rare event in out-of-sample data. Statistical methods for the analysis of binary data, such as logistic regression, even in their rare event and regularized forms, perform poorly at prediction. We compare the performance of Random Forests with three versions of logistic regression (classic logistic regression, Firth rare events logistic regression, and L1-regularized logistic regression), and find that the algorithmic approach provides significantly more accurate predictions of civil war onset in out-of-sample data than any of the logistic regression models. The article discusses these results and the ways in which algorithmic statistical methods like Random Forests can be useful to more accurately predict rare events in conflict data.
+
+=== PAPER B ===
+In an interesting and provocative paper, Muchlinski et al. (2016) make an important contribution
+by emphasizing the significance of predictive accuracy and empirically training a highly accurate
+random forest model. With an area under the curve (AUC) of 0.91, their random forest model
+outperforms by a large margin three leading logistic regression models: Fearon and Laitin (2003)
+with an AUC of 0.77, Collier and Hoeffler (2004) with an AUC of 0.82, and Hegre and Sambanis
+(2006) with an AUC of 0.80. The improvement is dramatic, and the paper has quickly established
+itself in the machine learning/prediction-inclined community in our discipline (Cederman and
+Weidmann 2017; Cranmer and Desmarais 2017).
+Muchlinski et al. (2016) have emphasized in their paper the importance of cross validation in
+evaluating their model’s predictive accuracy and applied tenfold cross validation throughout to
+tune the parameters. When evaluating the performance of their model, however, the authors have
+veered away from this approach and used models trained with the whole dataset instead. This
+leads to several incorrect presentations and interpretations of their results. In this comment, I
+point out and correct this error with respect to cross validation. I also report better prediction
+results using AdaBoosted trees and gradient boosted trees.
+
+Return ONLY a JSON object (no markdown fences) with exactly these keys:
+{"conflicting_claim": "<the main claim on which the papers disagree>",
+ "conflict_type": "<one of: contradictory_results, methodological_disagreement, replication_failure, definition_scope_mismatch, effect_size_disagreement, outdated_information>",
+ "explanation": "<2-4 sentences explaining the disagreement>"}

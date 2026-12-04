@@ -1,0 +1,11 @@
+{
+  "pair_id": "karkera-pair1",
+  "domain": "political science / machine learning",
+  "paper_a": {"title": "Comparing Random Forest with Logistic Regression for Predicting Class-Imbalanced Civil War Onset Data", "authors": "Muchlinski, Siroky, He, Kocher", "year": 2016, "doi_or_url": "https://doi.org/10.1093/pan/mpv024"},
+  "paper_b": {"title": "Comparing Random Forest with Logistic Regression for Predicting Class-Imbalanced Civil War Onset Data: A Comment", "authors": "Yu Wang", "year": 2019, "doi_or_url": "https://doi.org/10.1017/pan.2018.40"},
+  "conflicting_claim": "Random forest's reported performance is accepted at face value in Paper A. Paper B finds that, under proper cross-validation, the model still misses several onsets and that boosted trees outperform it.",
+  "conflict_type": "methodological_disagreement",
+  "evidence_a": "Sec. 4, Fig. 2: ROC AUC 0.91 for Random Forest vs 0.77-0.82 for the three logit models (cross-validated); Fig. 1 separation plot shows no false negatives; Table 1: out-of-sample AUC 0.60 vs 0.40-0.55.",
+  "evidence_b": "Wang (2019): Muchlinski et al. moved away from cross-validation and evaluated on models trained on the whole dataset, causing incorrect presentations of results; redrawn ROC curves and separation plots show type II errors; AdaBoosted and gradient-boosted trees outperform the random forest.",
+  "explanation": "Wang's comment re-examines Paper A's evaluation and finds inconsistencies between the reported AUC, ROC curve and separation plot, plus a much larger false-positive count for Random Forests, so the size of the claimed advantage is questioned. The disagreement is about how the models were evaluated and reported rather than opposite findings. (Check Wang's own conclusion: Kapoor & Narayanan 2023 report that Muchlinski's imputation was done on train and test data together.)"
+}

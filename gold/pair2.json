@@ -1,0 +1,11 @@
+{
+  "pair_id": "karkera-pair2",
+  "domain": "computer science / NLP",
+  "paper_a": {"title": "DetectGPT: Zero-Shot Machine-Generated Text Detection using Probability Curvature", "authors": "Mitchell, Lee, Khazatsky, Manning, Finn", "year": 2023, "doi_or_url": "arXiv:2301.11305"},
+  "paper_b": {"title": "Testing of Detection Tools for AI-Generated Text", "authors": "Weber-Wulff et al.", "year": 2023, "doi_or_url": "arXiv:2306.15666"},
+  "conflicting_claim": "Whether DetectGPT (zero-shot curvature-based detection) can reliably distinguish machine-generated from human-written text.",
+  "conflict_type": "definition_scope_mismatch",
+  "evidence_a": "Table 1: AUROC 0.95-0.99 on XSum for GPT-2, OPT-2.7, Neo-2.7, GPT-J, NeoX; Table 2: 0.84 (GPT-3) / 0.77 (Jurassic-2) on PubMedQA; evaluation on text sampled from open models, threshold-free AUROC.",
+  "evidence_b": "Sec. 5.1, Table 5 (binary approach): DetectGPT 25/54 = 46% accuracy, rank 11 of 14; it flags only 2/9 ChatGPT texts (class 03-AI) and 0/9 manually edited texts; Sec. 6-7 conclude the tools are neither accurate nor reliable.",
+  "explanation": "Paper A evaluates DetectGPT on samples from open models (GPT-2 family, GPT-J, NeoX) with AUROC, while Paper B tests the public tool on ChatGPT-generated, machine-translated and edited/paraphrased student-style texts using thresholded accuracy. The apparent contradiction comes largely from different source models, text types, metrics and adversarial conditions, not from one study refuting the other directly."
+}

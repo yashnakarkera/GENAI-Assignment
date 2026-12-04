@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Theory‑driven (procedural) models outperform traditional statistical models such as logistic regression in forecasting civil war onset",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A reports that a parsimonious, theory‑based procedural model achieves higher accuracy than logistic regression and other structural models. Paper B’s reproducibility study, after correcting data‑leakage errors, finds that complex ML models (including theory‑driven approaches) do not perform substantively better than decades‑old logistic regression, directly contradicting Paper A’s performance claim."
+}

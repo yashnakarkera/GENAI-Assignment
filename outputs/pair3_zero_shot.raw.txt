@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A claims that a theory‑grounded procedural model can forecast civil war onset with high accuracy and outperforms other (including atheoretical) models, whereas Paper B finds that after correcting data‑leakage errors, complex machine‑learning models do not outperform traditional logistic‑regression models, implying that previously reported high predictive performance may be inflated.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "Paper A attributes superior forecasting performance to a parsimonious, theory‑based approach, while Paper B identifies methodological flaws (data leakage) in prior ML‑based civil war prediction studies and shows that, when fixed, the claimed performance gains disappear. The disagreement stems from differing assessments of the validity of the predictive methods and their evaluation procedures."
+}

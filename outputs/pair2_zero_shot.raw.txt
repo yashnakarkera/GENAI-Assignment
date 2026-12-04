@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "DetectGPT can accurately detect LLM‑generated text with high performance (e.g., 0.95 AUROC), whereas existing AI‑text detection tools are reported to be inaccurate and unreliable.",
+  "conflict_type": "contradictory_results",
+  "explanation": "Paper A presents a new curvature‑based detector that achieves strong zero‑shot discrimination between human and model‑generated text. In contrast, Paper B evaluates a broad set of publicly available and commercial detectors and concludes that they fail to reliably distinguish AI‑generated content, showing a bias toward labeling text as human. The two papers therefore disagree on the overall effectiveness of AI‑text detection methods."
+}

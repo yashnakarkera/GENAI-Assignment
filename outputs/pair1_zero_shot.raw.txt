@@ -1,0 +1,5 @@
+{
+  "conflicting_claim": "Paper A asserts that Random Forests provide significantly more accurate out-of-sample predictions of civil war onset than logistic regression models, whereas Paper B argues that the reported Random Forest performance is inflated due to improper evaluation (using the full dataset instead of proper cross‑validation) and that other tree‑based methods (AdaBoost, gradient‑boosted trees) achieve superior predictive accuracy.",
+  "conflict_type": "methodological_disagreement",
+  "explanation": "The disagreement stems from differing methodological standards: Paper A accepts the Random Forest results as valid, while Paper B critiques the evaluation procedure and presents alternative models with higher accuracy. This leads to opposite conclusions about which algorithm is best for predicting civil war onset."
+}
