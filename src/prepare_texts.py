@@ -1,10 +1,11 @@
-"""Extract the abstract of each paper into data/<pair>_<a|b>.txt using pdftotext.
-Pair 1 paper B (Wang 2019) is not bundled: download it, save as papers/pair1_b_wang2019.pdf, re-run."""
+"""Extract the input text of each paper into data/<pair>_<a|b>.txt using pdftotext.
+Needs the PDFs in papers/ (see README for sources) and poppler (pdftotext) installed.
+Pair 1 paper B (Wang 2019, a comment) has no abstract, so its opening paragraphs are used."""
 import re, subprocess, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 CFG = {  # key: (pdf, start marker, end marker)
  "pair1_a": ("pair1_a_muchlinski2016.pdf", "The most commonly used", "1 Prediction"),
- "pair1_b": ("pair1_b_wang2019.pdf", "Abstract", "1 Introduction"),   # check markers after downloading
+ "pair1_b": ("pair1_b_wang2019.pdf", "In an interesting and provocative paper", "2 Spot the Error"),
  "pair2_a": ("pair2_a_mitchell2023.pdf", "The increasing fluency", "1. Introduction"),
  "pair2_b": ("pair2_b_weberwulff2023.pdf", "Abstract", "1. Introduction"),
  "pair3_a": ("pair3_a_blair2020.pdf", "Abstract", "Keywords"),

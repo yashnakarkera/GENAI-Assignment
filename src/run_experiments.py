@@ -1,5 +1,5 @@
 """Run every prompting strategy on every pair and save JSON to outputs/.
-Usage: export ANTHROPIC_API_KEY=...; python src/run_experiments.py [--model MODEL] [--dry-run]"""
+Usage: export GROQ_API_KEY=...; python src/run_experiments.py [--model MODEL] [--dry-run]"""
 import argparse, json, os, pathlib, re
 from prompts import STRATEGIES
 ROOT = pathlib.Path(__file__).resolve().parent.parent
