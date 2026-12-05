@@ -1,7 +1,7 @@
 {
-  "conflicting_claim": "Paper A asserts that Random Forests provide significantly more accurate out-of-sample predictions of civil war onset than logistic regression models, whereas Paper B argues that the reported Random Forest performance is inflated due to improper evaluation (using the full dataset instead of proper cross‑validation) and that other tree‑based methods (AdaBoost, gradient‑boosted trees) achieve superior predictive accuracy.",
+  "conflicting_claim": "Paper A asserts that Random Forests provide significantly more accurate out-of-sample predictions of civil war onset than logistic regression models, while Paper B argues that the reported Random Forest performance is inflated due to improper cross‑validation and that other tree‑based methods (AdaBoost, gradient boosting) achieve even better results.",
   "conflict_type": "methodological_disagreement",
-  "explanation": "The disagreement stems from differing methodological standards: Paper A accepts the Random Forest results as valid, while Paper B critiques the evaluation procedure and presents alternative models with higher accuracy. This leads to opposite conclusions about which algorithm is best for predicting civil war onset.",
+  "explanation": "The disagreement stems from how the models were evaluated. Paper A treats the Random Forest results as valid out-of-sample predictions, whereas Paper B points out a methodological error—training on the full dataset instead of using proper cross‑validation—leading to potentially overstated performance. This methodological clash yields divergent conclusions about the superiority of Random Forests.",
   "pair_id": "pair1",
   "strategy": "zero_shot",
   "model": "openai/gpt-oss-120b"

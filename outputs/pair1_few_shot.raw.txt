@@ -1,5 +1,5 @@
 {
-  "conflicting_claim": "Random Forests provide significantly more accurate predictions of civil war onset than logistic regression models",
+  "conflicting_claim": "Random Forests achieve high predictive accuracy (e.g., AUC ≈ 0.91) and substantially outperform logistic regression models for predicting civil war onset",
   "conflict_type": "methodological_disagreement",
-  "explanation": "Paper A reports that Random Forests outperform logistic regression in out-of-sample prediction, while Paper B argues that the cited Random Forest results (Muchlinski et al. 2016) are based on improper use of the full dataset rather than proper cross‑validation, casting doubt on the claimed superiority. The disagreement stems from differing evaluation methods and interpretations of predictive performance."
+  "explanation": "Paper A presents Random Forests as superior to logistic regression based on out‑of‑sample evaluation, whereas Paper B argues that the cited Random Forest results are based on models trained on the entire dataset rather than proper cross‑validation, inflating performance and calling the claimed superiority into question."
 }

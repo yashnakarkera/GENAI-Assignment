@@ -1,5 +1,5 @@
 {
-  "conflicting_claim": "DetectGPT can accurately detect LLM‑generated text with high performance (e.g., 0.95 AUROC), whereas existing AI‑text detection tools are reported to be inaccurate and unreliable.",
-  "conflict_type": "contradictory_results",
-  "explanation": "Paper A presents a new curvature‑based detector that achieves strong zero‑shot discrimination between human and model‑generated text. In contrast, Paper B evaluates a broad set of publicly available and commercial detectors and concludes that they fail to reliably distinguish AI‑generated content, showing a bias toward labeling text as human. The two papers therefore disagree on the overall effectiveness of AI‑text detection methods."
+  "conflicting_claim": "Paper A reports that a detection method (DetectGPT) can achieve high accuracy (0.95 AUROC) in distinguishing LLM‑generated text, while Paper B concludes that existing AI‑text detection tools are generally inaccurate and unreliable.",
+  "conflict_type": "definition_scope_mismatch",
+  "explanation": "Paper A evaluates a newly proposed curvature‑based detector that was not included in Paper B's benchmark of 12 public tools and two commercial systems. Paper B's claim about poor performance applies to the tools it tested, not to the novel method introduced by Paper A, leading to an apparent conflict that stems from differing definitions and scopes of \"detection tools.\""
 }
