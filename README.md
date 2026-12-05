@@ -3,7 +3,7 @@
 ## Setup
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt        # must include: openai
-export GROQ_API_KEY=your_key_here      # never commit the key
+export GROQ_API_KEY=XXXX
 
 ## Reproduce
 1. python src/run_experiments.py       # 3 pairs x 3 strategies -> outputs/*.json (model: openai/gpt-oss-120b, temperature 0)
